@@ -8,6 +8,11 @@ function names(users) {
   return users.map((u) => u.username).join(", ") || "yok";
 }
 
+function count(number, word) {
+  return `${number} ${word}${number === 1 ? "" : "s"}`;
+} 
+
+
 function showProfile(user) {
   console.log(`@${user.username}`);
   console.log(`  Takipçi (${user.followers.length}): ${names(user.followers)}`);
